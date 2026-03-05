@@ -1,0 +1,54 @@
+h2{
+color: darkblue;
+font-size: 24px;
+background-color: lightskyblue;
+font-family: Arial, sans-serif;
+}
+
+p{
+font-family: Arial,sans-serif; 
+color: darkslategrey;
+font-size: 17px;}
+
+h3{
+font-family: Arial,sans-serif; 
+color: darkslategrey;
+font-size: 18px;
+}
+
+li{
+font-family: Arial,sans-serif; 
+color: darkslategrey;
+font-size: 17px;   
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+font-family: Arial,sans-serif; 
+font-family: Arial,sans-serif; 
+color: darkslategrey;
+font-size: 17px;
+}
+
+th, td {
+border: 1px solid #ccc;
+padding: 12px;
+text-align: left;
+vertical-align: top;
+}
+
+th {
+background-color: #f2f2f2;
+font-weight: bold;
+}
+
+
+a{
+font-family: Arial,sans-serif; 
+font-size: 22px;
+}
+body{
+padding-bottom: 700px;
+}
